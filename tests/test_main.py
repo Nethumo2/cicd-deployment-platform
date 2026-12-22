@@ -17,11 +17,11 @@ def test_get_item_not_found():
 
 def test_root():
     response = client.get("/")
-    assert response.status_code == ...
-    assert response.json() == ...
+    assert response.status_code == 200
+    assert response.json() == {"message": "Welcome To the CI/CD Demo App"}
 
 
 def test_get_item():
     response = client.get("/items/1")
-    assert response.status_code == ...
-    assert response.json() == ...    
+    assert response.status_code == 200
+    assert response.json() == {"name": "Laptop", "price": 800}  
